@@ -1,4 +1,4 @@
-#!/bin/bsh
+#!/bin/bash
 
 echo "Welcome to my DevOps Journey!"
 echo "Today's lesson is Linux and Bash!."
