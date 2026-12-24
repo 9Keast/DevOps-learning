@@ -1,0 +1,2 @@
+This is my first practical exercise on Git branching.
+I am learning DevOps.
