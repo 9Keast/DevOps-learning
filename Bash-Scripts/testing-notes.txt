@@ -1,0 +1,2 @@
+#!/bin/bash
+echo "learning Git branching and merging in DevOps" > testing-notes.txt 
