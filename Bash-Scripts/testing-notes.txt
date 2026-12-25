@@ -1,2 +1,3 @@
 #!/bin/bash
 echo "This is the MAIN branch version > testing-notes.txt 
+echo "This is the DEVELOPMENT branch version" > testing-notes.txt 
