@@ -1,0 +1,2 @@
+#!/bin/bash
+"Learning Github pull requests in DevOps" > pull-request-note.txt
