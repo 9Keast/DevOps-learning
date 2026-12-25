@@ -1,2 +1,2 @@
 #!/bin/bash
-echo "learning Git branching and merging in DevOps" > testing-notes.txt 
+echo "This is the DEVELOPMENT branch version" > testing-notes.txt 
