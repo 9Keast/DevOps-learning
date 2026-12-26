@@ -24,3 +24,12 @@ jobs:
         run: echo "My secret is configured secuccessfully"
         env:
           MY_FIRST_SECRET: ${{ secrets.MY_FIRST_SECRET }}
+
+  system-info:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check linux version
+        run: uname -a
+      - name: Check available disk space
+        run: df -h
