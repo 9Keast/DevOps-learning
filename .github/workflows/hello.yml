@@ -11,4 +11,4 @@ jobs:
 
     steps:
       -name: Say hello
-        run: echo "Hello! My first Github Actions workflow is running successfully!"
+      run: echo "Hello! My first Github Actions workflow is running successfully!"
