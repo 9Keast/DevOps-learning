@@ -3,12 +3,12 @@ name: My first Github Action
 on:
  push:
    branches:
-      -development
+      - development
 
 jobs:
   greeting:
     runs-on: ubuntu-latest
 
     steps:
-      -name: Say hello
-      run: echo "Hello! My first Github Actions workflow is running successfully!"
+      - name: Say hello
+        run: echo "Hello! My first Github Actions workflow is running successfully!"
