@@ -4,6 +4,7 @@ on:
  push:
    branches:
       - development
+ workflow_dispatch:
 
 jobs:
   greeting:
@@ -12,3 +13,9 @@ jobs:
     steps:
       - name: Say hello
         run: echo "Hello! My first Github Actions workflow is running successfully!"
+
+      - name: Show current date
+        run: date
+
+      - name: Show working directory
+        run: pwd
