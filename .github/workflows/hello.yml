@@ -19,3 +19,8 @@ jobs:
 
       - name: Show working directory
         run: pwd
+
+      - name: Check secret
+        run: echo "My secret is configured secuccessfully"
+        env:
+          MY_FIRST_SECRET: ${{ secrets.MY_FIRST_SECRET }}
