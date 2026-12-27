@@ -8,6 +8,8 @@ on:
 
 jobs:
   greeting:
+       -name: DevOps Lesrning
+         run: echo "I am Learning DevOps with Github Actions!"
     runs-on: ubuntu-latest
 
     steps:
