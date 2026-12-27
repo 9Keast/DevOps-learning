@@ -1,0 +1,37 @@
+name: My first Github Action
+
+on:
+ push:
+   branches:
+      - development
+ workflow_dispatch:
+
+jobs:
+  greeting:
+    runs-on: ubuntu-latest
+    steps:
+      - name: DevOps Learning
+        run: echo "I am learning DevOps with Github Actions!"
+        
+      - name: Say hello
+        run: echo "Hello! My first Github Actions workflow is running successfully!"
+
+      - name: Show current date
+        run: date
+
+      - name: Show working directory
+        run: pwd
+
+      - name: Check secret
+        run: echo "My secret is configured secuccessfully"
+        env:
+          MY_FIRST_SECRET: ${{ secrets.MY_FIRST_SECRET }}
+
+  system-info:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check linux version
+        run: uname -a
+      - name: Check available disk space
+        run: df -h
