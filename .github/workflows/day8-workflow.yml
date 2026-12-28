@@ -8,11 +8,10 @@
  jobs:
     first-job:
       runs-on: ubuntu-latest
-
       steps:
         - name: Welcome Message
           run: echo "My Day 8 DevOps workflow is running successfully!"
 
         -  name: Show Current Date
-          run: date
+           run: date
  
