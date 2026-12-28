@@ -1,1 +1,27 @@
+name: Day 9 Multiple Jobs
 
+on:
+  push:
+    branches:
+      - development
+
+jobs:
+  build:
+    runs-on: unbuntu-latest
+    steps:
+      - name: Build Application
+        run: echo "Build Application..."
+
+  test:
+   needs: build
+   runs-on: ubuntu-latest
+   steps:
+    - name: Test Application
+      run: echo "Tseting Application..."
+
+  deploy: 
+     needs: test
+     runs-on: ubuntu latset
+     steps:
+       - name: Deploy Application
+         run: echo "Deploy Application..."
