@@ -7,7 +7,7 @@ on:
 
 jobs:
   build:
-    runs-on: unbuntu-latest
+    runs-on: unbuntu-22.04
     steps:
       - name: Build Application
         run: echo "Build Application..."
