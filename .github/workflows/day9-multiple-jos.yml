@@ -21,7 +21,7 @@ jobs:
 
   deploy: 
      needs: test
-     runs-on: ubuntu latset
+     runs-on: ubuntu latest
      steps:
        - name: Deploy Application
          run: echo "Deploy Application..."
