@@ -9,7 +9,7 @@ jobs:
 
   test:
     needs: build
-    runs-on: ubuntu-lest
+    runs-on: ubuntu-latest
     steps:
      - name: Run tests
        run: echo "Testing application..."
