@@ -1,1 +1,21 @@
+name: Day 10 artifacts
 
+on:
+  push:
+    branches: 
+      - development
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps: 
+      - name: Create artifacts file
+        run: |
+          mkdir -p output 
+          echo "My first Github Actions artifacts!" > output/report.txt
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: day10-report
+          path: output/report.txt
