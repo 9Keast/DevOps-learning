@@ -20,7 +20,7 @@ jobs:
       run: echo "Testing Application..."
 
   deploy: 
-     runs-on: ubuntu latest
+     runs-on: ubuntu-latest
      needs: test
      steps:
        - name: Deploy 
