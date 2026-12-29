@@ -1,1 +1,14 @@
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build Application
+        run: echo "Build Application..."
 
+ test:
+   needs: build
+   runs-on: ubuntu-lest
+   steps:
+     - name: Run tests
+       run: echo "Testing application..."
+    
