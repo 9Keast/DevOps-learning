@@ -1,6 +1,6 @@
 name: Day 12 - conditions Demo
 
-on:
+'on':
  push:
    branches:
      - development
