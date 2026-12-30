@@ -1,1 +1,17 @@
+name: Day 12 - conditions Demo
 
+on:
+ push:
+   branches:
+     - development
+
+jobs:
+  conditions-demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: First successful step
+        run: echo "My first step is successful!"
+
+      - name: Always run this step
+        if: always()
+        run: echo "This step runs regardless!"
