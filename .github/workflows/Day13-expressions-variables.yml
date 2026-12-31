@@ -1,1 +1,29 @@
+name: Day 13 - Expressions and Variables
 
+on:
+ push:
+   branches: 
+     - development
+ workflow_dispatch:
+
+env:
+  LEARNER: DevOps Student
+
+jobs:
+  variables-demo: 
+    runs-on: ubuntu-latest
+
+    env:
+      LESSON: Expressions and Variables
+      
+    steps:
+      - name: Display variables
+        run: |
+          echo "Hello, $LEARNER"
+          echo "Toay's lesson: $LESSON" 
+      - name: Display Github information
+        run: echo "Workflow triggered by ${{ Github.actor }}"
+
+      - name: Check branch
+        if: ${{ github.ref == 'refs/heads/development' }}
+        run: echo "We are working on the development branch!"
