@@ -1,0 +1,27 @@
+name: Day 14 - job outputs
+
+'on':
+ push:
+   branches: 
+     - development
+ workflow_dispatch:
+
+jobs:
+  first-job:
+     runs-on: ubuntu-latest
+
+     outputs:
+       project-name: $ {{ steps.set-name.outputs.project }}
+
+     steps:
+       - name: Set project nme
+         id: set-name
+         run: echo "project=DevOps-Learning" >> "$GITHUB_OUTPUT"
+         
+  second-job:
+        runs-on: ubuntu-latest
+        needs: first-job
+      
+        steps:
+         - name: Display project name
+           run: echo "This project is $ {{ needs.first-job.outputs.project-name }}"
