@@ -1,18 +1,11 @@
 name: Reusable Greeting Workflow
 
-'on':
+on:
   workflow_call:
 
-jobs:
-  greeting:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Say Hello
-        run: echo "Hello! This is my reusable GitHub Actions workflow."
-
-      - name: Show Date
-        run: date
-
-      - name: Show Message
-        run: echo "I am learning reusable workflows in DevOps!"
+ jobs:
+   greeting:
+     runs-on: ubuntu-latest
+     steps:
+       - name: say hello
+         run: echo "Hello! This is my first reusable workflow!"
