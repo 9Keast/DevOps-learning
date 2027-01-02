@@ -2,8 +2,7 @@ name: Reusable Greeting Workflow
 
 on:
   workflow_call:
-
- jobs:
+jobs:
    greeting:
      runs-on: ubuntu-latest
      steps:
