@@ -1,7 +1,8 @@
 name: Reusable Greeting Workflow
 
 on:
-  workflow_call:
+ workflow_call:
+ 
 jobs:
    greeting:
      runs-on: ubuntu-latest
