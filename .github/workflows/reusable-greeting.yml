@@ -1,6 +1,6 @@
 name: Reusable Greeting
 
-on:
+'on':
   workflow_call:
 jobs:
    greeting:
