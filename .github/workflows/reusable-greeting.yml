@@ -1,1 +1,14 @@
 
+name: Reusable Greeting Workflow
+
+on:
+  workflow_call:
+
+jobs:
+  greeting:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Say hello
+        run: echo "Hello! This is my reusable workflow!"
+
